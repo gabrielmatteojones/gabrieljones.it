@@ -22,36 +22,36 @@ const projectData = {
     index: "01",
     title: "Arena Giovani",
     category: "Iniziativa",
-    description: "Una scheda dedicata ad Arena Giovani, per raccogliere in un unico posto il percorso, le attività e i materiali del progetto.",
-    details: "Contenuti di approfondimento in aggiornamento. La scheda sarà completata con informazioni e materiali verificati."
+    description: "Uno spazio editoriale dedicato ad Arena Giovani. Qui potranno trovare posto il racconto dell’iniziativa, le persone che la animano, le attività, le immagini e i materiali che ne documentano il percorso.",
+    details: "DA COMPLETARE: descrizione ufficiale, periodo, luogo, ruolo personale, attività svolte, fotografie e collegamenti. Testo dimostrativo: da sostituire con informazioni confermate."
   },
   upid: {
     index: "02",
     title: "UPID",
     category: "Iniziativa",
-    description: "Uno spazio per raccontare UPID e documentarne lo sviluppo, le persone coinvolte e le risorse realizzate.",
+    description: "Una scheda per dare contesto a UPID: da dove nasce, quale esigenza affronta, chi partecipa e quali strumenti o iniziative ne fanno parte.",
     details: "Contenuti di approfondimento in aggiornamento. La scheda sarà completata con informazioni e materiali verificati."
   },
   bibliotecando: {
     index: "03",
     title: "Bibliotecando",
     category: "Iniziativa",
-    description: "La raccolta di riferimenti, attività e materiali legati a Bibliotecando.",
+    description: "Un contenitore per raccontare Bibliotecando attraverso il suo concept, le attività, i contenuti, le collaborazioni e i materiali prodotti.",
     details: "Contenuti di approfondimento in aggiornamento. La scheda sarà completata con informazioni e materiali verificati."
   },
   playbook: {
     index: "04",
     title: "Progetto Playbook",
     category: "Progetto",
-    description: "Un progetto personale in evoluzione, raccolto qui insieme alle altre idee e iniziative.",
-    details: "Obiettivi, fasi di sviluppo e materiali saranno aggiunti man mano che il progetto verrà documentato."
+    description: "Un progetto personale da seguire nel tempo: obiettivi, ricerca, prove, decisioni, prototipi e prossimi passi potranno essere documentati in questa scheda.",
+    details: "DA COMPLETARE: concept definitivo, stato attuale, obiettivi, contributo personale, tappe, materiali visivi e risultati. I campi sono una traccia editoriale, non dati già verificati."
   },
   inspired: {
     index: "05",
     title: "Inspired by Gabriel",
     category: "Progetto indipendente",
-    description: "Un progetto con una propria identità e uno spazio web dedicato, distinto da questo archivio.",
-    details: "Per approfondire, visita il sito indipendente Inspired by Gabriel.",
+    description: "Un progetto indipendente con una propria identità e un sito dedicato. In questo archivio compare come parte del percorso, mentre servizi e attività freelance restano nel suo spazio separato.",
+    details: "La scheda raccoglie il collegamento al progetto indipendente. Per servizi, contatti e attività freelance, visita il sito dedicato.",
     external: true
   }
 };
