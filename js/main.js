@@ -115,3 +115,23 @@ filters.forEach((filter) => {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+
+// Reveal sections as they enter the viewport (with a safe fallback).
+(() => {
+  const targets = document.querySelectorAll(".section-top, .project-card, .manifesto-copy, .note-card, .now-row, .contact-bottom");
+  if (!targets.length) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+    targets.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+  targets.forEach((el) => el.classList.add("reveal-on-scroll"));
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+  targets.forEach((el) => observer.observe(el));
+})();
