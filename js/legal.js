@@ -1,5 +1,5 @@
 (() => {
- const key="gj-essential-notice-v1";
+ const key="gj-essential-notice-v2";
  const getChoice=()=>{try{return localStorage.getItem(key)}catch{return null}};
  const saveChoice=()=>{try{localStorage.setItem(key,"seen")}catch{}};
  const banner=document.createElement("aside");
