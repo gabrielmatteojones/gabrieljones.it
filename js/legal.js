@@ -20,6 +20,8 @@
   const links=document.createElement("div");links.className="legal-footer-links";
   links.innerHTML='<a href="privacy-policy.html">Privacy</a><a href="cookie-policy.html">Cookie</a><a href="note-legali.html">Note legali</a><button type="button" data-reopen-cookie>Preferenze cookie</button>';
   footer.appendChild(links);
+  const mail=document.createElement("a");mail.href="mailto:gabriel.jones@18f.it";mail.textContent="gabriel.jones@18f.it";mail.className="footer-email";footer.appendChild(mail);
+  const credit=document.createElement("span");credit.className="powered";credit.textContent="Powered by 18F Group";footer.appendChild(credit);
   links.querySelector("button").addEventListener("click",()=>{banner.hidden=false;settings.hidden=false});
  }
  document.querySelectorAll("[data-year]").forEach(e=>e.textContent=new Date().getFullYear());
